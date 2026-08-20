@@ -1,0 +1,2 @@
+# Required for Word COM automation on Windows
+pywin32>=306
